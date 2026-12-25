@@ -1,7 +1,7 @@
 {
-    "version": "0.0.15",
-    "installer_url": "https://github.com/BlueFireCryptic/AGTRadarVersion/releases/download/v0.0.15/Alita_International_Setup_v0.0.15.exe",
-    "sha256": "bdfcb03495f943080af8fced9c430e267faa561311b1ff498fc47b28189de8e4",
+    "version": "0.0.16",
+    "installer_url": "https://github.com/BlueFireCryptic/AGTRadarVersion/releases/download/v0.0.16/Alita_International_Setup_v0.0.16.exe",
+    "sha256": "3bf536a0ea27ebf6f9b83d8ea007e2cfe5920999adf0036239b24f8047064dc1",
     "maintenance": {
         "active": false,
         "message": "",
